@@ -143,7 +143,7 @@
                         Hadirkan karakter dan keunikan melalui koleksi
                         parfum eksklusif dari Imah Wangi.
                     </p>
-                    <small>LUXURY FRAGRANCE HOUSE</small>
+                    <small>IMAH WANGI</small>
                 </div>
 
                 <div class="col-md-4 mb-4">
@@ -159,10 +159,10 @@
                     <h5>Hubungi Kami</h5>
                     <p>
                         <i class="fas fa-envelope"></i>
-                        Email: Hubungi admin untuk informasi kontak resmi
+                        Email: info@imahwangi.com 
                         <br>
                         <i class="fas fa-phone"></i>
-                        Telepon: Hubungi admin untuk informasi kontak resmi
+                        Telepon: 0812-3456-7890
                     </p>
                 </div>
             </div>
